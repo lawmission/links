@@ -11,8 +11,8 @@ main{max-width:430px;margin:0 auto;overflow:hidden;position:relative;min-height:
 .hero .logo{position:absolute;top:24px;left:50%;transform:translateX(-50%)}
 .body{position:relative;margin-top:-26px;padding:0 26px 46px;text-align:center}
 h1{font-size:28px;line-height:36px}
-h2{font-size:18px;font-weight:500;opacity:.8;margin-top:6px}
-ul{list-style:none;margin-top:16px;font-size:14px;line-height:18px;color:#353432}
+h2{font-size:18px;font-weight:500;color:rgba(18,18,18,.8);margin-top:6px}
+ul{list-style:none;margin-top:16px;font-size:14px;line-height:18px;color:rgba(53,52,50,.8)}
 li::before{content:"•";margin-right:8px}
 .more{margin-top:16px;height:40px;padding:0 16px;border:0;border-radius:8px;background:#fff;color:#555;
   font:700 14px Pretendard,sans-serif;box-shadow:0 1px 8px rgba(0,0,0,.12);cursor:pointer}
