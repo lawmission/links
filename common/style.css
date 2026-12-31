@@ -9,10 +9,16 @@ main{max-width:430px;margin:0 auto;overflow:hidden;position:relative;min-height:
   background:linear-gradient(rgba(241,242,243,0),rgba(241,242,243,.6) 45%,#F1F2F3 78%)}
 .logo{display:block;width:87px;height:29px}
 .hero .logo{position:absolute;top:24px;left:50%;transform:translateX(-50%)}
+.lang{position:absolute;z-index:1;top:25px;right:26px;display:flex;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.lang a{width:32px;height:24px;background:#fff;color:#8A8D91;font-size:12px;font-weight:600;line-height:24px;text-align:center}
+.lang a:first-child{border-radius:6px 0 0 6px}
+.lang a:last-child{border-radius:0 6px 6px 0}
+.lang a.on{background:#282626;color:#fff}
 .body{position:relative;margin-top:-26px;padding:0 26px 46px;text-align:center}
 h1{font-size:28px;line-height:36px}
 h2{font-size:18px;font-weight:500;color:rgba(18,18,18,.8);margin-top:6px}
-ul{list-style:none;margin-top:16px;font-size:14px;line-height:18px;color:rgba(53,52,50,.8)}
+ul{list-style:none;margin:16px -13px 0;font-size:14px;line-height:18px;color:rgba(53,52,50,.8)}
+li{white-space:pre-line}
 li::before{content:"•";margin-right:8px}
 .more{margin-top:16px;height:40px;padding:0 16px;border:0;border-radius:8px;background:#fff;color:#555;
   font:700 14px Pretendard,sans-serif;box-shadow:0 1px 8px rgba(0,0,0,.12);cursor:pointer}
@@ -26,7 +32,7 @@ li::before{content:"•";margin-right:8px}
 .post{display:flex;align-items:center;gap:12px;height:68px;padding:0 12px;margin-top:16px;border-radius:12px;
   background:#282626;color:#fff;text-align:left;font-size:14px;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.2)}
 .post img{width:40px;height:40px;border-radius:6px;flex:none}
-.post span{flex:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.post span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .post i{width:8px;height:8px;margin-right:8px;border:solid #aaa;border-width:2px 2px 0 0;transform:rotate(45deg);flex:none}
 footer{margin-top:106px;display:flex;justify-content:center}
 
