@@ -26,6 +26,7 @@ window.PROFILE = {
     linkedin: "https://www.linkedin.com/in/sunghoon-kim-5b7a50245/",
     facebook: "#", x: "#", instagram: "#"  // 아직 더미입니다. 항목을 지우면 아이콘이 숨겨집니다
   },
+  email: "kairos@lawmission.net",   // 메일 아이콘. 지우면 아이콘이 숨겨집니다
   homepage: "https://lawmission.net/",
   contact: "https://lawmission.net/contact/",
   // 최신 3개까지 보입니다. titleEn은 영어 화면 제목입니다(없으면 한글 제목). 비우면 "최근 작업" 영역이 숨겨집니다. type: newsletter / blog / facebook
