@@ -27,7 +27,7 @@
     var b = el("button", "more", "더보기"), open = false, extra = [];
     b.onclick = function () {
       open = !open;
-      if (open) extra = p.more.map(function (t) { var li = el("li", "", t); list.append(li); return li; });
+      if (open) extra = p.more.map(function (t) { var li = el("li", "added", t); list.append(li); return li; });
       else extra.forEach(function (li) { li.remove(); });
       b.textContent = open ? "접기" : "더보기";
     };
@@ -49,4 +49,20 @@
   }
   var f = el("footer"); f.append(img("../common/img/logo.png", "logo", "MISSION")); body.append(f);
   root.append(hero, body);
+
+  // 화면에 들어오는 순서대로 하나씩 떠오릅니다
+  var items = body.querySelectorAll("h1, h2, ul, .more, .sns, .btn, .label, .post, footer");
+  if (!("IntersectionObserver" in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.filter(function (e) { return e.isIntersecting; }).forEach(function (e, n) {
+      var t = e.target;
+      io.unobserve(t);
+      setTimeout(function () {
+        t.classList.add("in");
+        // 끝난 뒤에는 클래스를 지워 누름/호버 효과가 바로 반응하게 합니다
+        setTimeout(function () { t.classList.remove("reveal", "in"); }, 700);
+      }, n * 70);
+    });
+  });
+  items.forEach(function (t) { t.classList.add("reveal"); io.observe(t); });
 })();
